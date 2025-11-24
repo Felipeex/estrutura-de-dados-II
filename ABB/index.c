@@ -31,9 +31,9 @@ int main() {
   printf("Pre: ");
   exibirPreOrdem(tree);
 
-  printf("\n");
+/*   printf("\n");
   printf("Pre (Segunda forma): ");
-  exibirPreOrdemSegundaForma(tree);
+  exibirPreOrdemSegundaForma(tree); */
 
   printf("\n");
   printf("In: ");
